@@ -1,2 +1,1 @@
-# Tc115-1106
-万葉超音波温泉専用
+# SELDController用BveExPluginインストーラ
